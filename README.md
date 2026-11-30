@@ -1,80 +1,68 @@
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> Olá, sou a Monalisa 
+# Hi, I'm Monalisa! 👋
 
-A seguir poderá conhecer um pouquinho do meu perfil profissional. 
-Sinta-se à vontade para entrar em contato para colaborações ou discussões sobre os tópicos abaixo!
+### Software Engineer | Tech Lead | Backend & AI Engineering
 
-## Formação Acadêmica
-- Graduação em Engenharia em Telecomunicações.
-- Pós-graduação em Desenvolvimento Full Stack.
-- Mestrado em Engenharia de Software (em andamento).
+Software Engineer with 7+ years of experience designing, developing, and delivering scalable software solutions.
 
-## Experiência Profissional
-- Experiência na utilização do framework Yocto Project para sistemas embarcados.
-- Experiência na criação de webservices utilizando os frameworks ASP.NET Core e Spring JAVA.
-- Desenvolvimento de APIs RESTful e SOAP.
-- Conhecimentos em manipulação de bancos de dados SQL.
+My work focuses on backend engineering, distributed systems, cloud architecture, and AI-powered applications.
 
-## Linguagens de Programação
-- C#
-- C
-- C++
+I enjoy solving complex engineering problems, designing reliable systems, and building technology that delivers real business value.
+
+## 🚀 Technical Expertise
+
+**Backend Engineering**
+- TypeScript, Node.js
+- C#, ASP.NET Core
+- REST APIs, Microservices
+- Distributed Systems
+
+**Cloud & Infrastructure**
+- AWS
+- Docker
+- Terraform
+- CI/CD
+- Infrastructure as Code
+
+**AI Engineering**
+- Generative AI
+- Large Language Models (LLMs)
+- AI Agents
+- Agent Orchestration
+- LLM Integrations
+
+**Frontend**
+- React
+- Next.js
 - JavaScript
-- Python
 
-## Conhecimento em HTML e CSS
+## 🎓 Education
 
-## Conhecimentos em R e Python para análise de dados
+- Master's Degree in Software Engineering
+- Postgraduate Studies in Artificial Intelligence for Developers
+- Bachelor's Degree in Telecommunications Engineering
 
-## Testes Automatizados
-- Experiência em testes automatizados utilizando microPython.
+## 💡 Areas of Interest
 
-## Contribuições
-- Contribuidora ativa em projetos públicos e fóruns relacionados a C/C++.
-- Sempre em busca de compartilhar experiências e contribuir para a comunidade.
-  
-## Contato
-- [LinkedIn](https://www.linkedin.com/in/monalisa-conceição-silva/)
-- [GitHub](https://github.com/monahsilva)
-- [Email](monalisasilvapa@gmail.com)
+- Software Architecture
+- Backend Engineering
+- Distributed Systems
+- Cloud Computing
+- Generative AI
+- Agentic AI Systems
+- Engineering Leadership
 
-  
+## 📌 Featured Projects
 
-### Hello, I'm Monalisa 👋
+Here are some projects showcasing my engineering interests and technical skills:
 
-Below you can get to know a little about my professional profile.
-Feel free to reach out for collaborations or discussions on the topics below!
+- **AI Agents:** Intelligent agents and LLM-powered applications.
+- **Backend Systems:** APIs, integrations, and distributed architectures.
+- **Cloud Infrastructure:** Automation, containerization, and Infrastructure as Code.
 
-## Academic Background
-- Bachelor's degree in Telecommunications Engineering.
-- Postgraduate degree in Full Stack Development.
-- Master's degree in Software Engineering (in progress).
+[Explore my repositories](https://github.com/monahsilva?tab=repositories)
 
-## Professional Experience
-- Experience using the Yocto Project framework for embedded systems.
-- Experience in creating webservices using the ASP.NET Core and Spring JAVA frameworks.
-- Development of RESTful and SOAP APIs.
-- Knowledge in SQL database manipulation.
+## 📫 Let's Connect
 
-## Programming Languages
-- C#
-- C
-- C++
-- JavaScript
-- Python
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/monalisa-conceição-silva/)
 
-## HTML and CSS Knowledge
-
-## R and Python Knowledge for Data Analysis
-
-## Automated Testing
-- Experience in automated testing using microPython.
-
-## Contributions
-- Active contributor to public projects and forums related to C/C++.
-- Always seeking to share experiences and contribute to the community.
-
-## Contact
-- [LinkedIn](https://www.linkedin.com/in/monalisa-conceição-silva/)
-- [GitHub](https://github.com/monahsilva)
-- Email: monalisasilvapa@gmail.com
-
+---
